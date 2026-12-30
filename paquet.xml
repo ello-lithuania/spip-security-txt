@@ -1,0 +1,25 @@
+<paquet
+	prefix="securitytxt"
+	categorie="security"
+	version="1.0.0"
+	etat="test"
+	compatibilite="[4.4.0;4.*]"
+	logo="prive/themes/spip/images/securitytxt-xx.svg"
+	schema="1.0.0"
+	developpement="https://github.com/ello-lithuania/spip-security-txt"
+>
+
+	<nom>security.txt</nom>
+	<!-- Publier un fichier /.well-known/security.txt (RFC 9116) -->
+
+	<auteur lien="https://kokybiskasvetaine.lt/en/">Justas Arbatauskis</auteur>
+
+	<copyright>2026</copyright>
+
+	<licence lien="https://www.gnu.org/licenses/gpl-3.0.html">GPL 3</licence>
+
+	<menu nom="securitytxt" titre="securitytxt:titre_menu" parent="menu_configuration" icone="images/securitytxt-xx.svg" action="configurer_securitytxt" />
+
+	<pipeline nom="autoriser" inclure="securitytxt_autoriser.php" />
+	<pipeline nom="alertes_auteur" inclure="securitytxt_pipelines.php" />
+</paquet>

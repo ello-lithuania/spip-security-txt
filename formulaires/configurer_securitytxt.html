@@ -1,0 +1,61 @@
+<div class="formulaire_spip formulaire_configurer formulaire_#FORM">
+	<h3 class="titrem"><:securitytxt:titre_formulaire:></h3>
+	[<div class="reponse_formulaire reponse_formulaire_ok" role="status">(#ENV**{message_ok})</div>]
+	[<div class="reponse_formulaire reponse_formulaire_erreur" role="alert">(#ENV*{message_erreur})</div>]
+	[(#ENV{editable})
+	<form method="post" action="#ENV{action}"><div>
+		#ACTION_FORMULAIRE
+		<div class="editer-groupe">
+			<div class="editer editer_contact obligatoire[ (#ENV**{erreurs/contact}|oui)erreur]">
+				<label for="contact"><:securitytxt:label_contact:> <span class="obligatoire"><:info_obligatoire_02:></span></label>
+				[<span class="erreur_message">(#ENV**{erreurs/contact})</span>]
+				<p class="explication" id="explication_contact"><:securitytxt:explication_contact:></p>
+				<textarea name="contact" id="contact" class="textarea" rows="3" cols="40" aria-describedby="explication_contact" required="required">#ENV{contact}</textarea>
+			</div>
+			<div class="editer editer_expires obligatoire[ (#ENV**{erreurs/expires}|oui)erreur]">
+				<label for="expires"><:securitytxt:label_expires:> <span class="obligatoire"><:info_obligatoire_02:></span></label>
+				[<span class="erreur_message">(#ENV**{erreurs/expires})</span>]
+				<p class="explication" id="explication_expires"><:securitytxt:explication_expires:></p>
+				<input type="date" name="expires" id="expires" class="date" value="#ENV{expires}" aria-describedby="explication_expires" required="required" />
+			</div>
+			<div class="editer editer_langues[ (#ENV**{erreurs/langues}|oui)erreur]">
+				<label for="langues"><:securitytxt:label_langues:></label>
+				[<span class="erreur_message">(#ENV**{erreurs/langues})</span>]
+				<p class="explication" id="explication_langues"><:securitytxt:explication_langues:></p>
+				<input type="text" name="langues" id="langues" class="text" value="#ENV{langues}" aria-describedby="explication_langues" />
+			</div>
+			<div class="editer editer_policy[ (#ENV**{erreurs/policy}|oui)erreur]">
+				<label for="policy"><:securitytxt:label_policy:></label>
+				[<span class="erreur_message">(#ENV**{erreurs/policy})</span>]
+				<p class="explication" id="explication_policy"><:securitytxt:explication_policy:></p>
+				<input type="text" name="policy" id="policy" class="text" value="#ENV{policy}" aria-describedby="explication_policy" />
+			</div>
+			<div class="editer editer_encryption[ (#ENV**{erreurs/encryption}|oui)erreur]">
+				<label for="encryption"><:securitytxt:label_encryption:></label>
+				[<span class="erreur_message">(#ENV**{erreurs/encryption})</span>]
+				<p class="explication" id="explication_encryption"><:securitytxt:explication_encryption:></p>
+				<input type="text" name="encryption" id="encryption" class="text" value="#ENV{encryption}" aria-describedby="explication_encryption" />
+			</div>
+			<div class="editer editer_acknowledgments[ (#ENV**{erreurs/acknowledgments}|oui)erreur]">
+				<label for="acknowledgments"><:securitytxt:label_acknowledgments:></label>
+				[<span class="erreur_message">(#ENV**{erreurs/acknowledgments})</span>]
+				<p class="explication" id="explication_acknowledgments"><:securitytxt:explication_acknowledgments:></p>
+				<input type="text" name="acknowledgments" id="acknowledgments" class="text" value="#ENV{acknowledgments}" aria-describedby="explication_acknowledgments" />
+			</div>
+			<div class="editer editer_hiring[ (#ENV**{erreurs/hiring}|oui)erreur]">
+				<label for="hiring"><:securitytxt:label_hiring:></label>
+				[<span class="erreur_message">(#ENV**{erreurs/hiring})</span>]
+				<p class="explication" id="explication_hiring"><:securitytxt:explication_hiring:></p>
+				<input type="text" name="hiring" id="hiring" class="text" value="#ENV{hiring}" aria-describedby="explication_hiring" />
+			</div>
+			<div class="editer editer_csaf[ (#ENV**{erreurs/csaf}|oui)erreur]">
+				<label for="csaf"><:securitytxt:label_csaf:></label>
+				[<span class="erreur_message">(#ENV**{erreurs/csaf})</span>]
+				<p class="explication" id="explication_csaf"><:securitytxt:explication_csaf:></p>
+				<input type="text" name="csaf" id="csaf" class="text" value="#ENV{csaf}" aria-describedby="explication_csaf" />
+			</div>
+		</div>
+		<p class="boutons"><span class="image_loading">&nbsp;</span><input type="submit" class="btn submit" value="<:bouton_enregistrer:>" /></p>
+	</div></form>
+	]
+</div>

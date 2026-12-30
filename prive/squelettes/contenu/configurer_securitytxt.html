@@ -1,0 +1,18 @@
+[(#AUTORISER{configurer,_securitytxt}|sinon_interdire_acces)]
+<h1 class="grostitre"><:securitytxt:titre_page:></h1>
+
+<div class="ajax">
+	#FORMULAIRE_CONFIGURER_SECURITYTXT
+</div>
+
+<h2><:securitytxt:apercu:></h2>
+[<pre class="spip_code" tabindex="0">(#VAL|securitytxt_contenu|entites_html)</pre>]
+[(#VAL|securitytxt_contenu|non)<p><:securitytxt:apercu_vide:></p>]
+
+<h2><:securitytxt:adresse:></h2>
+<p><:securitytxt:adresse_texte:> <a href="[(#URL_PAGE{security.txt}|url_absolue|attribut_html)]">[(#URL_PAGE{security.txt}|url_absolue)]</a></p>
+<p><:securitytxt:adresse_norme:> <a href="[(#VAL|securitytxt_url|attribut_html)]">[(#VAL|securitytxt_url)]</a></p>
+<p><:securitytxt:adresse_regle:></p>
+<pre class="spip_code" tabindex="0">RewriteRule ^\.well-known/security\.txt$ spip.php?page=security.txt [QSA,L]</pre>
+<p><:securitytxt:adresse_nginx:></p>
+<pre class="spip_code" tabindex="0">location = /.well-known/security.txt { rewrite ^ /spip.php?page=security.txt last; }</pre>
