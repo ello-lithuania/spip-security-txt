@@ -51,7 +51,7 @@ rappel dans l'espace privé 30 jours avant la date, puis une alerte une fois la 
 
 Échelle [Dalia](https://daliascale.org/fr/) : **D4, généré par IA, dirigé par l'humain**. Le code, les textes et les tests
 ont été écrits par un assistant IA. Le plugin a été installé et essayé sur un vrai SPIP 4.4.34 : formulaire, erreurs de
-saisie, fichier public, alertes, règle Apache et désinstallation.
+saisie, fichier public, alertes, règle Apache et désinstallation. La règle nginx n’a pas encore été essayée.
 
 ## Licence
 
